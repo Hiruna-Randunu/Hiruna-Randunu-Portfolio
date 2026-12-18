@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hiruna | Portfolio</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&family=Inter&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+  }
+}
+</script>
+
+</head>
+<body>
+  <header>
+  <button class="menu-btn" aria-label="Menu" aria-expanded="false">☰</button>
+  <nav>
+    <a href="#home" class="active">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+  <main>
+    <section id="home">
+      <div class="intro">
+        <p class="hello">Hello, I'm</p>
+        <h2>Hiruna</h2>
+        <h1>Randunu</h1>
+        <p class="role">&gt; Computing Undergraduate / Security Enthusiast<span class="cursor"></span></p>
+        <p class="about-line">Always curious about what lies beneath the surface, enjoy questioning ideas, exploring complex systems, and discovering new perspectives. Constantly learning, evolving, and finding my own way forward.</p>
+        <a href="#projects" class="button primary">View projects</a>
+        <a href="cv.pdf" class="button" download>Download CV</a>
+      </div>
+      <div id="head-3d"></div>
+    </section>
+
+    <section id="about" class="page">
+  <h2>About Me</h2>
+
+  <div class="about-grid">
+    <div>
+      <h3>Professional summary</h3>
+      <p>
+        I'm a Computing undergraduate passionate about technology, problem-solving, and 
+        continuous learning. With an interest in cybersecurity, networking, and software 
+        development, I enjoy exploring how systems work, tackling new challenges, and 
+        turning knowledge into practical skills. I'm always looking to learn, grow, 
+        and expand my technical horizons.
+      </p>
+    </div>
+
+    <div>
+      <h3>Interests</h3>
+      <ul class="tags">
+        <li>Cyber security</li>
+        <li>IoT and embedded systems</li>
+        <li>Networking</li>
+        <li>Digital Forensics</li>
+        <li>Critical Infrastructure</li>
+      </ul>
+    </div>
+
+    <div>
+      <h3>Career objective</h3>
+      <p>
+        To start a career in cyber security, beginning with an internship where
+        I can learn from experienced professionals and apply my programming and
+        hardware skills.
+      </p>
+    </div>
+  </div>
+</section>
+    
+    <section id="skills" class="page">
+        <h2>Skills</h2> 
+
+  <div class="skills-grid">
+    <div>
+      <h3>Technical Skills</h3>
+
+      <div class="skill-group">
+        <h4>Programming</h4>
+        <ul class="tags">
+          <li>C#</li>
+          <li>Java</li>
+          <li>C</li>
+          <li>C++</li>
+          <li>JavaScript</li>
+          <li>HTML</li>
+          <li>css</li>
+        </ul>
+      </div>
+
+      <div class="skill-group">
+        <h4>Networking</h4>
+        <ul class="tags">
+          <li>Networking Fundamentals</li>
+          <li>TCP/IP & OSI Models</li>
+          <li>VLAN Configuration</li>
+          <li>IP Addressing & Subnetting</li>
+          <li>Network Security Fundamentals</li>
+          <li>OSPF Routing Fundamentals</li>
+        </ul>
+      </div>
+
+      <div class="skill-group">
+        <h4>Design and tools</h4>
+        <ul class="tags">
+          <li>Autodesk Fusion 360</li>
+          <li>Cisco Packet Tracer</li>
+          <li>VS and VS Code</li>
+          <li>Git and GitHub</li>
+          <li>AutoCAD</li>
+          <li>Figma</li>
+        </ul>
+      </div>
+    </div>
+
+    <div>
+      <h3>Soft skills</h3>
+      <ul class="soft-list">
+        <li>Teamwork</li>
+        <li>Problem solving</li>
+        <li>Communication</li>
+        <li>Self-learning</li>
+        <li>Attention to Detail</li>
+        <li>Analytical Thinking & Critical Thinking</li>
+        <li>Curiosity & Continuous Learning</li>
+        <li>Adaptability</li>
+        <li>Time Management</li>
+        <li>Leadership</li>
+        <li>Learning Agility</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+    <section id="projects" class="page">
+        <h2>Projects</h2>
+  <article class="project">
+    <img src="ripe check.jpeg" alt="RipeCheck prototype with the ESP32, gas sensor and OLED display">
+    <div>
+      <h3>RipeCheck</h3>
+      <dl>
+        <dt>Problem</dt>
+        <dd>Judging whether fruit is ripe by sight and touch is not always reliable.</dd>
+        <dt>My contribution</dt>
+        <dd>Wrote the ESP32 firmware, designed the 3D-printable housing in Fusion 360, and helped prepare the report and presentation for our HCI group project.</dd>
+        <dt>Tools</dt>
+        <dd>ESP32, MQ-135 gas sensor, SSD1306 OLED, Arduino IDE, Autodesk Fusion 360</dd>
+      </dl>
+    </div>
+  </article>
+
+  <article class="project">
+    <img src="Project 2.png" alt="Screenshot of this portfolio website">
+    <div>
+      <h3>Portfolio website</h3>
+      <dl>
+        <dt>Problem</dt>
+        <dd>I needed one professional place to present my work when applying for internships.</dd>
+        <dt>My contribution</dt>
+        <dd>Analysed the requirements, designed the layout and wireframes, built the site and published it online.</dd>
+        <dt>Tools</dt>
+        <dd>HTML, CSS, JavaScript, VS Code, Git, GitHub Pages</dd>
+      </dl>
+    </div>
+  </article>
+</section>
+
+    <section id="contact" class="page">
+  <h2>Contact</h2>
+  <p class="contact-big">Let's talk about internships and projects.</p>
+
+  <ul class="contact-list">
+    <li><span>Email</span><a href="mailto:hirunarandunubandara@gmail.com">hirunarandunubandara@gmail.com</a></li>
+    <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/hiruna-randunu-871996456" target="_blank" rel="noopener">linkedin.com/in/hiruna-randunu</a></li>
+    <li><span>GitHub</span><a href="https://github.com/Hiruna-Randunu" target="_blank" rel="noopener">github.com/Hiruna-Randunu</a></li>
+  </ul>
+</section>
+  </main>
+
+  <script type="module" src="head.js"></script>
+</body>
+</html>
